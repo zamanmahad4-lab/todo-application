@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>My Daily Tasks</h1>
+    <p>Organize and track your daily tasks easily</p>
+  </header>
+
+  <main>
+    <section class="add-task">
+      <h2>Add New Task</h2>
+      <form>
+        <input type="text" placeholder="Enter task title">
+        <input type="date">
+        <select>
+          <option>Low</option>
+          <option>Medium</option>
+          <option>High</option>
+        </select>
+        <button type="submit">Add Task</button>
+      </form>
+    </section>
+
+    <section class="filters">
+      <button class="active">All</button>
+      <button>Active</button>
+      <button>Completed</button>
+    </section>
+
+    <section class="task-list">
+      <h2>Task List</h2>
+      <ul>
+        <li>
+          <input type="checkbox">
+          <span class="title">Complete HTML assignment</span>
+          <span class="priority high">High</span>
+          <span class="date">2027-01-02</span>
+          <button>Edit</button><button>Delete</button>
+        </li>
+        <li>
+          <input type="checkbox">
+          <span class="title">Buy groceries</span>
+          <span class="priority low">Low</span>
+          <span class="date">2027-01-03</span>
+          <button>Edit</button><button>Delete</button>
+        </li>
+        <li>
+          <input type="checkbox" checked>
+          <span class="title completed">Read CSS notes</span>
+          <span class="priority medium">Medium</span>
+          <span class="date">2026-12-31</span>
+          <button>Edit</button><button>Delete</button>
+        </li>
+        <li>
+          <input type="checkbox">
+          <span class="title">Practice Git commands</span>
+          <span class="priority medium">Medium</span>
+          <span class="date">2027-01-04</span>
+          <button>Edit</button><button>Delete</button>
+        </li>
+        <li>
+          <input type="checkbox" checked>
+          <span class="title completed">Morning walk</span>
+          <span class="priority low">Low</span>
+          <span class="date">2026-12-30</span>
+          <button>Edit</button><button>Delete</button>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>My Daily Tasks - DigiSkills Full Stack Development with MERN</p>
+  </footer>
+</body>
+</html>
